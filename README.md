@@ -6,4 +6,6 @@ U toku semestra, imaćemo 6 vježbi i projekat.
 4. vežba: 25. novembar, rok za predaju je 08. decembar u 23.59
 5. vežba: 09. decembar, rok za predaju je 22. decembar u 23.59
 6. vežba: 23. decembar, rok za predaju je 05. januar u 23.59
+
+
    KRAJ :)
